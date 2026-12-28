@@ -11,15 +11,20 @@ Maker of software. Founder of [**Umami**](https://umami.is). Viber of code.
 
 ## 🚀 Projects
 
-- [**Umami**](https://umami.is) — Modern, privacy-focused analytics platform.
-- [**Dream**](https://dreamide.app) — Frontier IDE built for AI coding.
+### Umami Software
+- [**Umami**](https://umami.is) — Privacy-first web and product analytics platform.
+- [**Dream**](https://dream.umami.is) — Frontier IDE built for AI coding.
+- [**Shiso**](https://shiso.umami.is) - Documention site generator powered by MDX. Open source alternative to Mintlify.
+- [**Zen**](https://zen.umami.is) — React UI framework built on UI SDK.
+
+### Personal
 - [**Astrofox**](https://astrofox.io) — Motion graphics program for audio reactive visuals.
 - [**Noto**](https://github.com/mikecao/noto) — Simple notes application with cloud sync.
-- [**Codemeter**](https://github.com/mikecao/codemeter) — Track your Claude Code and Codex usage.
+- [**Codemeter**](https://github.com/mikecao/codemeter) — Track your AI agent usage.
 - [**Get Down**](https://github.com/mikecao/get-down) — Download manager powered by yt-dlp.
 - [**Partty**](https://github.com/mikecao/partty) — A terminal emulator that remembers.
+- [**SSH Buddy**](https://github.com/mikecao/ssh-buddy) — A desktop SSH client. Each saved profile has its own terminal, file trees and transfer queue.
+- [**FF Buddy**](https://github.com/mikecao/ff-buddy) — A desktop app for encoding, remuxing, trimming, splitting, and joining videos with FFmpeg. 
 - [**Reddit Pixels**](https://github.com/mikecao/reddit-pixels) — Better browsing experience for media from reddit.
-- [**Zen**](https://zen.umami.is) — Props-driven React component library built for speed.
 - [**Flight**](https://flightphp.com) — PHP micro-framework designed for lightweight web development.
 - [**Audio Starfighter**](https://github.com/mikecao/audio-starfighter) — Audio-reactive side scrolling space shooter.
-
