@@ -28,3 +28,10 @@ Maker of software. Founder of [**Umami**](https://umami.is). Viber of code.
 - [**Reddit Pixels**](https://github.com/mikecao/reddit-pixels) — Better browsing experience for media from reddit.
 - [**Flight**](https://flightphp.com) — PHP micro-framework designed for lightweight web development.
 - [**Audio Starfighter**](https://github.com/mikecao/audio-starfighter) — Audio-reactive side scrolling space shooter.
+- [**Next Basics**](https://github.com/mikecao/next-basics) — Everyday utilities for Next.js.
+- [**React Basics**](https://github.com/mikecao/react-basics) — A library of everyday React components.
+- [**NetDetect**](https://github.com/mikecao/netdetect) — Windows app that detects when a new network connection is established.
+- [**Shorty**](https://github.com/mikecao/shorty) — A simple URL shortener for PHP.
+- [**Gulp GLSL**](https://github.com/mikecao/gulp-glsl) — Gulp plugin that converts GLSL code into minified strings.
+- [**Hashkit**](https://github.com/mikecao/hashkit) — A tool for generating short ids like Youtube, Bitly and Imgur.
+- [**Sparrow**](https://github.com/mikecao/sparrow) — A simple database toolkit for PHP.
