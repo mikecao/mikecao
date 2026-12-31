@@ -14,7 +14,7 @@ Maker of software. Founder of [**Umami**](https://umami.is). Viber of code.
 ### Umami Software
 - [**Umami**](https://umami.is) — Privacy-first web and product analytics platform.
 - [**Dream**](https://dream.umami.is) — One app for working with all your AI agents.
-- [**Shiso**](https://shiso.umami.is) - Documention site generator powered by MDX. Open source alternative to Mintlify.
+- [**Shiso**](https://shiso.umami.is) - Documention site generator powered by MDX.
 - [**Zen**](https://zen.umami.is) — React UI framework built on UI SDK.
 
 ### Personal
