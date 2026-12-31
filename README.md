@@ -24,7 +24,8 @@ Maker of software. Founder of [**Umami**](https://umami.is). Viber of code.
 - [**Get Down**](https://github.com/mikecao/get-down) — Download manager powered by yt-dlp.
 - [**Partty**](https://github.com/mikecao/partty) — A terminal emulator that remembers.
 - [**SSH Buddy**](https://github.com/mikecao/ssh-buddy) — A desktop SSH client. Each saved profile has its own terminal, file trees and transfer queue.
-- [**FF Buddy**](https://github.com/mikecao/ff-buddy) — A desktop app for encoding, remuxing, trimming, splitting, and joining videos with FFmpeg. 
+- [**FF Buddy**](https://github.com/mikecao/ff-buddy) — A desktop app for encoding, remuxing, trimming, splitting, and joining videos with FFmpeg.
+- [**Many Commands**](https://github.com/mikecao/many-commands) — A CLI that runs many commands.
 - [**Reddit Pixels**](https://github.com/mikecao/reddit-pixels) — Better browsing experience for media from reddit.
 - [**Flight**](https://flightphp.com) — PHP micro-framework designed for lightweight web development.
 - [**Sparrow**](https://github.com/mikecao/sparrow) — A simple database toolkit for PHP.
