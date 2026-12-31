@@ -27,6 +27,7 @@ Maker of software. Founder of [**Umami**](https://umami.is). Viber of code.
 - [**FF Buddy**](https://github.com/mikecao/ff-buddy) — A desktop app for encoding, remuxing, trimming, splitting, and joining videos with FFmpeg. 
 - [**Reddit Pixels**](https://github.com/mikecao/reddit-pixels) — Better browsing experience for media from reddit.
 - [**Flight**](https://flightphp.com) — PHP micro-framework designed for lightweight web development.
+- [**Sparrow**](https://github.com/mikecao/sparrow) — A simple database toolkit for PHP.
 - [**Audio Starfighter**](https://github.com/mikecao/audio-starfighter) — Audio-reactive side scrolling space shooter.
 - [**Next Basics**](https://github.com/mikecao/next-basics) — Everyday utilities for Next.js.
 - [**React Basics**](https://github.com/mikecao/react-basics) — A library of everyday React components.
@@ -34,4 +35,3 @@ Maker of software. Founder of [**Umami**](https://umami.is). Viber of code.
 - [**Shorty**](https://github.com/mikecao/shorty) — A simple URL shortener for PHP.
 - [**Gulp GLSL**](https://github.com/mikecao/gulp-glsl) — Gulp plugin that converts GLSL code into minified strings.
 - [**Hashkit**](https://github.com/mikecao/hashkit) — A tool for generating short ids like Youtube, Bitly and Imgur.
-- [**Sparrow**](https://github.com/mikecao/sparrow) — A simple database toolkit for PHP.
